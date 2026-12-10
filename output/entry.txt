@@ -1,0 +1,1 @@
+Friday night, the deploy went out at 11:47 PM, the database died mid-migration, and when the alerts stopped we opened the backup folder and found it had been empty for years.
